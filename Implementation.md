@@ -1,13 +1,20 @@
 ## Implementation
 
-Sending data with a socket.
+Sending data with a websockets.
+
+I will use either Socket.io or WS for my websockets (have no experience yet with websockets)
+
+I will send the ball coordinations and the bar coordinations to each user in a certain time.
 
 ## Hosting
-I will host the website, etc. on a free service in the internet, so I can access it with the URL and the port (?!) on my mobile phone
+I will host the server, client on a free service in the internet, so I can access it with the URL and the port (?!) on my mobile phone.
+
+Or I just run my server on my laptop (probably better solution?)
 
 ## Game logic
 
 I will programm the complete game logic in typescript without any engines
+Using jQuery
 
 ### Bar movement
 For the bar movement I will only change the coordinations with an constante
@@ -22,3 +29,14 @@ If the ball hits a wall, I change the direction
 ## Database
 
 I will use couchDB, where I just increase the score (int) from a user (String)
+
+To get data from my couchDB I will just use my IP-Adress and the port from couchDB
+
+
+## Connection
+
+![connection](https://user-images.githubusercontent.com/31988348/34226069-d8c2f64e-e5c8-11e7-8ef2-6cc99922570a.PNG)
+
+Server and database run on my laptop
+
+So the clients communicate with my IP-Adress from my laptop to get the data they need (stats, coordinations)
