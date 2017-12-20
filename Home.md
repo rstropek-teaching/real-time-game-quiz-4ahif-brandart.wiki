@@ -14,6 +14,17 @@ Looks like this:
 
 ![scoreAndTouch](https://user-images.githubusercontent.com/31988348/34222041-777fb09c-e5ba-11e7-87e5-b507f4f00b91.png)
 
+Each user can move the bar in the bottom, but it looks like the enemy moves the bar in the top.
+
 ## Database
 Each user has to choose a name in the beginning.
-If one user has a score than 10 in the pong game, 1 point will be added for his name in the database. So if one player gets a score of 20, a second point will be added in the database and so on.
+
+If one user has a score of 10 in the pong game, 1 point will be added for his name in the database. 
+
+So if one player gets a score of 20, a second point will be added in the database and so on.
+
+## Stats
+On the top right corner the will be a button, where the player can see the scores of the whole players.
+Displayed with the username and the scorepoints
+
+
