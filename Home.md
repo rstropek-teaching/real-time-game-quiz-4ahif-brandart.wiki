@@ -24,7 +24,7 @@ If one user has a score of 10 in the pong game, 1 point will be added for his na
 So if one player gets a score of 20, a second point will be added in the database and so on.
 
 ## Stats
-On the top right corner the will be a button, where the player can see the scores of the whole players.
+On the top right corner the will be a hiddon button, where the player can see the scores of the whole players.
 Displayed with the username and the scorepoints
 
 
