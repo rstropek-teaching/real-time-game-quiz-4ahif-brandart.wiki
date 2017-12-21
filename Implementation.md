@@ -2,14 +2,14 @@
 
 Sending data with a websockets.
 
-I will use either Socket.io or WS for my websockets (have no experience yet with websockets)
+I will use Socket.io
 
 I will send the ball coordinations and the bar coordinations to each user in a certain time.
 
 ## Hosting
-I will host the server, client on a free service in the internet, so I can access it with the URL and the port (?!) on my mobile phone.
 
-Or I just run my server on my laptop (probably better solution? Apache Server?)
+I just run my server on my laptop
+
 
 ## Game logic
 
