@@ -9,7 +9,7 @@ I will send the ball coordinations and the bar coordinations to each user in a c
 ## Hosting
 I will host the server, client on a free service in the internet, so I can access it with the URL and the port (?!) on my mobile phone.
 
-Or I just run my server on my laptop (probably better solution?)
+Or I just run my server on my laptop (probably better solution? Apache Server?)
 
 ## Game logic
 
