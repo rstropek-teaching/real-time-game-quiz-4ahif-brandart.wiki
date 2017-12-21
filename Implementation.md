@@ -39,4 +39,8 @@ To get data from my couchDB I will just use my IP-Adress and the port from couch
 
 Server and database run on my laptop
 
-So the clients communicate with my IP-Adress from my laptop to get the data they need (stats, coordinations)
+So the clients communicate with my IP-Adress from my laptop to get the data they need 
+
+to get the stats I will use REST
+
+for the coordinates I will use WebSockets
